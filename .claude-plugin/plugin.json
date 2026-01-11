@@ -1,0 +1,10 @@
+{
+  "name": "youtube-assistant",
+  "version": "1.0.0",
+  "description": "유튜브 영상 제작 도우미. Main Orchestrator 중심 서브에이전트 오케스트레이션으로 스크립트 첨삭, 트렌드 분석, 썸네일/제목 추천, 음악 추천 제공.",
+  "author": {
+    "name": "gprecious",
+    "email": "gprecious@users.noreply.github.com"
+  },
+  "keywords": ["youtube", "video", "script", "thumbnail", "trend", "harmon-circle", "storytelling"]
+}
